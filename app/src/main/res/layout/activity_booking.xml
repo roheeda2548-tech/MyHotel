@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="กรอกข้อมูลผู้เข้าพัก"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FF1493"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Check-in / Check-out (ไม่แก้ตามที่คุณบอก) -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/etCheckIn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/field_style"
+                android:clickable="true"
+                android:drawableStart="@android:drawable/ic_menu_my_calendar"
+                android:drawablePadding="10dp"
+                android:focusable="false"
+                android:hint="Check-in" />
+
+            <EditText
+                android:id="@+id/etCheckOut"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:hint="Check-out"
+                android:background="@drawable/field_style"
+                android:drawableStart="@android:drawable/ic_menu_my_calendar"
+                android:drawablePadding="10dp"
+                android:focusable="false"
+                android:clickable="true"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etFirstName"
+            android:hint="First Name"
+            android:background="@drawable/field_style"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Last Name -->
+        <EditText
+            android:id="@+id/etLastName"
+            android:hint="Last Name"
+            android:background="@drawable/field_style"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Phone -->
+        <EditText
+            android:id="@+id/etPhone"
+            android:hint="Phone"
+            android:inputType="phone"
+            android:background="@drawable/field_style"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/field_style"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Note -->
+        <EditText
+            android:id="@+id/etNote"
+            android:hint="Special Request"
+            android:background="@drawable/field_style"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="top"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Button -->
+        <Button
+            android:id="@+id/btnConfirm"
+            android:text="Confirm Booking"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF6B9A"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"/>

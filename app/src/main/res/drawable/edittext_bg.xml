@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <!-- สีพื้น -->
+        <solid android:color="#00C300"/>
+
+        <!-- กรอบ -->
+        <stroke
+            android:width="2dp"
+            android:color="#FF1493"/>
+
+        <!-- มุมโค้ง -->
+        <corners android:radius="25dp"/>
+
+        <!-- padding ข้างใน -->
+        <padding
+            android:left="16dp"
+            android:right="16dp"/>
+    </shape>
+</selector>
